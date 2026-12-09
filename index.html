@@ -2,38 +2,49 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Nos graduamos · Promoción LEX 2026</title>
-<meta name="description" content="Viernes 18 de diciembre de 2026 · La Cúpula, Cerro de Pasco. Abre tu invitación y confirma tu asistencia.">
+<meta name="description" content="Viernes 18 de diciembre de 2026, 7:00 p. m. · La Cúpula, Cerro de Pasco. Abre tu invitación y confirma tu asistencia.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nos graduamos · Promoción LEX 2026">
-<meta property="og:description" content="Viernes 18 de diciembre · La Cúpula, Cerro de Pasco. Toca para abrir tu invitación y confirmar tu asistencia.">
+<meta property="og:description" content="Viernes 18 de diciembre · 7:00 p. m. · La Cúpula, Cerro de Pasco. Toca para abrir tu invitación y confirmar tu asistencia.">
 <meta property="og:url" content="https://leonidveliz963-debug.github.io/lex2026/">
 <meta property="og:image" content="https://leonidveliz963-debug.github.io/lex2026/foto.jpg">
 <meta name="theme-color" content="#13245e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23d0202f'/%3E%3Ctext x='32' y='43' font-size='32' text-anchor='middle' fill='%23fff' font-family='serif'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-:root{--navy:#13245e;--navy2:#0c1a48;--red:#d0202f;--red2:#a91524;--sky:#4f8fdc;--white:#fff;--snow:#f4f6fb;--ink:#13245e;--soft:#55618a;--line:#dde2ef}
+:root{--navy:#13245e;--navy2:#0c1a48;--red:#d0202f;--red2:#a91524;--sky:#4f8fdc;--white:#fff;--snow:#f4f6fb;--ink:#13245e;--soft:#55618a;--line:#dde2ef;--side:400px}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 "Jost",system-ui,sans-serif;overflow-x:clip}
 .band{position:relative;padding:clamp(56px,9vw,96px) max(6vw,18px);text-align:center}
 .wrap{max-width:780px;margin:0 auto;position:relative}
 .lab{font:600 13px "Jost";letter-spacing:.28em;margin:0 0 12px;color:var(--red)}
 h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spacing:.02em}
+.sub{color:var(--soft);margin:0 auto;max-width:46ch}
 .stripes{height:12px;background:repeating-linear-gradient(-45deg,var(--red) 0 14px,var(--white) 14px 28px,var(--navy) 28px 42px,var(--white) 42px 56px)}
 .confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .confetti i{position:absolute;top:-20px;width:8px;height:14px;border-radius:2px;opacity:.9;animation:fall linear infinite}
 @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.vis{opacity:1;transform:none}
+.send{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:0 24px;border:0;border-radius:999px;background:var(--red);color:#fff;font:600 17px "Jost";text-decoration:none;cursor:pointer;box-shadow:0 12px 24px -12px rgba(208,32,47,.8);transition:background .2s,transform .2s}
+.send:hover{background:var(--red2);transform:translateY(-1px)}.send:disabled{opacity:.6;cursor:wait}
+.send:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.send svg{width:20px;height:20px;flex:none}
+.send.navy{background:var(--navy);box-shadow:0 12px 24px -12px rgba(19,36,94,.8)}.send.navy:hover{background:var(--navy2)}
+.send.wa{background:#1f9d58;box-shadow:0 12px 24px -12px rgba(31,157,88,.8)}.send.wa:hover{background:#178048}
+@media (min-width:1100px){main{margin-right:var(--side)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
 <!-- ===== SOBRE ===== -->
 <style>
-#intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:radial-gradient(90% 70% at 50% 35%,#20388a,var(--navy2) 72%);color:#fff;cursor:pointer;transition:opacity .8s ease,visibility 0s .8s}
+#intro{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:24px;background:radial-gradient(90% 70% at 50% 35%,#20388a,var(--navy2) 72%);color:#fff;cursor:pointer;transition:opacity .8s ease,visibility 0s .8s}
 #intro.gone{opacity:0;visibility:hidden}
 .iw{width:min(440px,100%);text-align:center;position:relative;z-index:1}
 .iw .k{font:600 13px "Jost";letter-spacing:.34em;color:#ffb3ba;margin:0}
@@ -72,7 +83,7 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
       <div class="seal"><i>L</i></div>
     </div>
     <button class="tapb" type="button">Abrir invitación <span aria-hidden="true">→</span></button>
-    <p class="d">VIERNES 18 · DICIEMBRE · 2026</p>
+    <p class="d">VIERNES 18 DE DICIEMBRE · 7:00 P. M.</p>
   </div>
 </div>
 
@@ -86,9 +97,16 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
 .wreath small{position:absolute;bottom:31%;font:600 12px "Jost";letter-spacing:.34em;color:#ffb3ba}
 .hero h1{font:500 clamp(48px,12vw,80px)/1 "Cormorant Garamond",serif;font-style:italic;margin:26px 0 0}
 .hero .lead{font:italic 500 clamp(20px,3.8vw,24px)/1.45 "Cormorant Garamond",serif;color:#d5def7;max-width:30ch;margin:16px auto 0}
-.chip{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:30px;padding:12px 24px;border-radius:999px;background:var(--red);font:600 14px "Jost";letter-spacing:.14em;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
-@media(max-width:520px){.chip{flex-direction:column;border-radius:18px}.chip i{display:none}}
-.chip i{font-style:normal;opacity:.7}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:560px;margin:34px auto 0;border:1px solid rgba(255,255,255,.22);border-radius:20px;background:rgba(255,255,255,.06);backdrop-filter:blur(4px)}
+.facts div{padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.facts div+div{border-left:1px solid rgba(255,255,255,.18)}
+.facts svg{width:22px;height:22px;color:#ff8a94;margin-bottom:4px}
+.facts b{font:600 clamp(15px,3.6vw,18px)/1.2 "Jost"}
+.facts span{font-size:12px;letter-spacing:.16em;color:#c8d4f5}
+.hcta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.hcta .send{width:auto;padding:0 30px}
+.ghost{display:inline-flex;align-items:center;gap:8px;min-height:56px;padding:0 26px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);color:#fff;text-decoration:none;font:600 16px "Jost";transition:background .2s}
+.ghost:hover{background:rgba(255,255,255,.1)}.ghost svg{width:18px;height:18px}
 </style>
 <section class="band hero">
   <div class="confetti" data-n="18"></div>
@@ -97,7 +115,15 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
     <p class="lab" style="color:#ffb3ba;margin:24px 0 0">PROMOCIÓN 2026</p>
     <h1>Nos graduamos</h1>
     <p class="lead">Sé parte de este evento tan importante para nuestra vida profesional.</p>
-    <div class="chip"><span>VIERNES 18 DE DICIEMBRE</span><i>·</i><span>CERRO DE PASCO</span></div>
+    <div class="facts">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><b>Vie 18 dic</b><span>FECHA</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><b>7:00 p. m.</b><span>HORA</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><b>La Cúpula</b><span>LUGAR</span></div>
+    </div>
+    <div class="hcta">
+      <button class="send js-rsvp" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="js-ctaT">Confirmar asistencia</span></button>
+      <a class="ghost" href="#tarjeta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Descargar invitación</a>
+    </div>
   </div>
 </section>
 <div class="stripes" aria-hidden="true"></div>
@@ -111,10 +137,9 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
 .tape{position:absolute;width:110px;height:30px;opacity:.88;top:-12px}
 .tape.l{left:-18px;transform:rotate(-24deg);background:var(--red)}
 .tape.r{right:-18px;transform:rotate(22deg);background:var(--sky)}
-.photo .sub{color:var(--soft);margin:0}
 </style>
 <section class="band photo" id="foto">
-  <div class="wrap">
+  <div class="wrap rv">
     <p class="lab">SOMOS</p>
     <h2>La Promoción LEX 2026</h2>
     <p class="sub">Once compañeros, un mismo logro.</p>
@@ -133,23 +158,24 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
 .date .s{font:600 14px "Jost";letter-spacing:.22em;color:var(--soft);padding:12px 0;border-block:2px solid var(--red)}
 .date .n{font:700 clamp(84px,21vw,124px)/.9 "Cinzel",serif}
 .date .m{grid-column:1/-1;font:italic 500 26px "Cormorant Garamond",serif;margin-top:4px}
+.hora{display:inline-flex;align-items:center;gap:10px;margin:22px 0 0;padding:10px 22px;border-radius:999px;background:var(--navy);color:#fff;font:600 17px "Jost";box-shadow:0 12px 24px -14px rgba(19,36,94,.9)}
+.hora svg{width:22px;height:22px;color:#ff8a94}
 .cdl{font:600 15px "Jost";letter-spacing:.22em;color:var(--soft);margin:40px 0 0}
 .cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:460px;margin:14px auto 0}
 .cd div{background:var(--navy);color:#fff;border-radius:12px;padding:16px 4px 10px;border-top:5px solid var(--red);box-shadow:0 12px 24px -14px rgba(19,36,94,.8)}
 .cd b{display:block;font:700 clamp(28px,7.5vw,42px)/1 "Cinzel",serif;font-variant-numeric:tabular-nums}
 .cd span{font-size:12px;letter-spacing:.16em;color:#c8d4f5}
-.hora{margin:18px 0 0;font-weight:600}
 </style>
 <section class="band fecha">
-  <div class="wrap">
+  <div class="wrap rv">
     <p class="lab">LA FECHA</p>
     <div class="date"><div class="s">VIERNES</div><div class="n">18</div><div class="s">2026</div><div class="m">de diciembre</div></div>
+    <p class="hora"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Empezamos a las 7:00 p. m.</p>
     <p class="cdl" id="cdl">FALTAN</p>
     <div class="cd">
       <div><b id="cdD">–</b><span>DÍAS</span></div><div><b id="cdH">–</b><span>HORAS</span></div>
       <div><b id="cdM">–</b><span>MIN</span></div><div><b id="cdS">–</b><span>SEG</span></div>
     </div>
-    <p class="hora" id="hora" hidden></p>
   </div>
 </section>
 
@@ -163,14 +189,15 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
 .auth .nm{font:600 clamp(22px,4.4vw,26px)/1.25 "Cormorant Garamond",serif;margin-top:8px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:left;margin-top:24px}
 @media(max-width:560px){.grid{grid-template-columns:1fr}}
-.mem{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 16px -14px rgba(19,36,94,.6)}
+.mem{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 16px -14px rgba(19,36,94,.6);transition:transform .2s,box-shadow .2s}
+.mem:hover{transform:translateY(-2px);box-shadow:0 14px 24px -16px rgba(19,36,94,.7)}
 .mem .ini{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font:700 14px "Cinzel",serif}
 .mem:nth-child(2n) .ini{background:var(--red)}
 .mem b{display:block;font:600 19px/1.2 "Cormorant Garamond",serif}
 .mem small{font-size:14px;color:var(--soft)}
 </style>
 <section class="band">
-  <div class="wrap">
+  <div class="wrap rv">
     <div class="duo">
       <div class="auth"><p class="r">ASESOR</p><p class="nm">Dr. Oscar Abel Figueroa Mejía</p></div>
       <div class="auth"><p class="r">DIRECTOR DEL PROGRAMA</p><p class="nm">Dr. Julio César Lagos Huere</p></div>
@@ -194,7 +221,7 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
 </section>
 <div class="stripes" aria-hidden="true"></div>
 
-<!-- ===== CONFIRMAR ASISTENCIA ===== -->
+<!-- ===== CONFIRMADOS (resumen en la página) ===== -->
 <style>
 .rsvp{background:var(--snow)}
 .count{display:inline-flex;align-items:center;gap:18px;margin:22px auto 8px;padding:16px 28px;border-radius:20px;background:var(--navy);color:#fff;text-align:left;box-shadow:0 16px 30px -16px rgba(19,36,94,.9)}
@@ -202,24 +229,8 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
 .count span{font:500 15px/1.35 "Jost";color:#c8d4f5}.count span strong{display:block;color:#fff;font-size:17px}
 .who{margin:12px auto 0;max-width:560px;color:var(--soft);font-size:15px;min-height:24px}
 .who em{font-style:normal;color:var(--ink);font-weight:600}
-form.f{max-width:520px;margin:28px auto 0;background:#fff;border-radius:20px;padding:clamp(20px,5vw,32px);text-align:left;border-top:6px solid var(--red);box-shadow:0 20px 40px -24px rgba(19,36,94,.6)}
-.fl{display:block;font:600 14px "Jost";margin:0 0 6px}
-.fl small{font-weight:400;color:var(--soft)}
-.in{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:16px "Jost";color:var(--ink);background:#fff;margin-bottom:18px}
-.in:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(79,143,220,.25)}
-textarea.in{min-height:84px;resize:vertical}
-.step{display:flex;align-items:center;gap:12px;margin-bottom:18px}
-.step button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:600 24px/1 "Jost";cursor:pointer}
-.step button:hover{background:var(--navy);color:#fff}
-.step output{min-width:56px;text-align:center;font:700 30px "Cinzel",serif}
-.send{width:100%;min-height:56px;border:0;border-radius:999px;background:var(--red);color:#fff;font:600 17px "Jost";cursor:pointer;box-shadow:0 12px 24px -12px rgba(208,32,47,.8);transition:background .2s,transform .2s}
-.send:hover{background:var(--red2);transform:translateY(-1px)}.send:disabled{opacity:.6;cursor:wait}
-.err{color:var(--red2);font-weight:500;margin:10px 0 0;min-height:1em}
-.ok{max-width:520px;margin:28px auto 0;background:#fff;border-radius:20px;padding:32px 22px;border-top:6px solid var(--navy);box-shadow:0 20px 40px -24px rgba(19,36,94,.6)}
-.ok .big{font:600 clamp(32px,7vw,42px)/1.1 "Caveat",cursive;color:var(--red);margin:0}
-.ok p{margin:10px 0 0;color:var(--soft)}
-.ok button{margin-top:16px;background:none;border:0;color:var(--navy);font:600 15px "Jost";text-decoration:underline;cursor:pointer;min-height:44px}
-.wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:34px;text-align:left}
+.rsvp .send{width:auto;margin-top:22px;padding:0 34px}
+.wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px;text-align:left}
 @media(max-width:560px){.wall{grid-template-columns:1fr}}
 .note{background:#fff;border-radius:14px;padding:14px 16px;border-left:5px solid var(--sky);box-shadow:0 8px 18px -16px rgba(19,36,94,.7)}
 .note:nth-child(3n+2){border-left-color:var(--red)}.note:nth-child(3n){border-left-color:var(--navy)}
@@ -228,33 +239,48 @@ textarea.in{min-height:84px;resize:vertical}
 .wallt{font:700 clamp(22px,5vw,28px) "Cinzel",serif;margin:46px 0 0}
 </style>
 <section class="band rsvp" id="confirmar">
-  <div class="wrap">
+  <div class="wrap rv">
     <p class="lab">¿VIENES?</p>
     <h2>Confirma tu asistencia</h2>
-    <div class="count"><b id="nPer">–</b><span><strong>personas confirmadas</strong><span id="nConf">Cargando…</span></span></div>
+    <div class="count"><b class="js-nPer">–</b><span><strong>personas confirmadas</strong><span class="js-nConf">Cargando…</span></span></div>
     <p class="who" id="who"></p>
-
-    <form class="f" id="form" novalidate>
-      <label class="fl" for="fNom">Tu nombre</label>
-      <input class="in" id="fNom" name="nombre" autocomplete="name" maxlength="60" placeholder="Ej. María Torres" required>
-      <span class="fl">¿Cuántas personas vienen? <small>(contándote a ti)</small></span>
-      <div class="step"><button type="button" id="menos" aria-label="Menos personas">−</button><output id="nOut" aria-live="polite">1</output><button type="button" id="mas" aria-label="Más personas">+</button></div>
-      <label class="fl" for="fDe">¿Quién te invitó?</label>
-      <select class="in" id="fDe" name="de"></select>
-      <label class="fl" for="fMsg">Mensaje para los graduados <small>(opcional)</small></label>
-      <textarea class="in" id="fMsg" name="mensaje" maxlength="300" placeholder="¡Felicidades, promo!"></textarea>
-      <button class="send" id="send" type="submit">Confirmar asistencia</button>
-      <p class="err" id="err" role="alert"></p>
-    </form>
-    <div class="ok" id="ok" hidden>
-      <p class="big" id="okT">¡Gracias!</p>
-      <p>Tu asistencia quedó registrada. ¡Te esperamos el viernes 18!</p>
-      <button type="button" id="otra">Confirmar a otra persona</button>
-    </div>
-
+    <button class="send js-rsvp" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="js-ctaT">Confirmar asistencia</span></button>
     <div id="wallBox" hidden>
       <p class="wallt">Mensajes para la promo</p>
       <div class="wall" id="wall"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DESCARGAR INVITACIÓN ===== -->
+<style>
+.tarjeta{background:#fff}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(22px,5vw,48px);align-items:center;max-width:760px;margin:34px auto 0;text-align:left}
+@media(max-width:700px){.tg{grid-template-columns:1fr}}
+.tf{background:var(--snow);border-radius:20px;padding:clamp(20px,4vw,28px);border-top:6px solid var(--navy)}
+.tp{position:relative;width:100%;max-width:300px;margin:0 auto}
+.tp canvas{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 26px 50px -24px rgba(19,36,94,.75),0 2px 6px rgba(19,36,94,.15)}
+.tp small{display:block;text-align:center;margin-top:10px;color:var(--soft);font-size:13px;letter-spacing:.14em}
+.tbtn{display:grid;gap:10px;margin-top:6px}
+</style>
+<section class="band tarjeta" id="tarjeta">
+  <div class="wrap rv">
+    <p class="lab">TU INVITACIÓN</p>
+    <h2>Descarga tu invitación</h2>
+    <p class="sub">Escribe el nombre del invitado y cuántas personas van. Se arma una imagen lista para guardar o mandar por WhatsApp.</p>
+    <div class="tg">
+      <div class="tf">
+        <label class="fl" for="iNom">Nombre del invitado</label>
+        <input class="in" id="iNom" maxlength="60" autocomplete="name" placeholder="Ej. Familia Torres">
+        <span class="fl">¿Cuántas personas? <small>(contándolo a él/ella)</small></span>
+        <div class="step"><button type="button" id="iMenos" aria-label="Menos personas">−</button><output id="iOut" aria-live="polite">1</output><button type="button" id="iMas" aria-label="Más personas">+</button></div>
+        <div class="tbtn">
+          <button class="send" id="iDl" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Descargar imagen</button>
+          <button class="send wa" id="iSh" type="button" hidden><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>Enviar por WhatsApp</button>
+        </div>
+        <p class="err" id="iErr" role="alert"></p>
+      </div>
+      <div class="tp"><canvas id="cv" width="1080" height="1920" aria-label="Vista previa de la invitación"></canvas><small>VISTA PREVIA</small></div>
     </div>
   </div>
 </section>
@@ -278,15 +304,14 @@ textarea.in{min-height:84px;resize:vertical}
 .act.done svg{background:#2e7d5b}
 .share{margin-top:48px;padding-top:36px;border-top:1px solid rgba(255,255,255,.18)}
 .share p{margin:0;color:#c8d4f5}
-.wa{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 26px;margin-top:14px;border-radius:999px;background:#1f9d58;color:#fff;text-decoration:none;font:600 16px "Jost";transition:background .2s,transform .2s}
-.wa:hover{background:#178048;transform:translateY(-2px)}.wa svg{width:22px;height:22px}
+.share .send{width:auto;margin-top:14px}
 </style>
 <div class="stripes" aria-hidden="true"></div>
 <section class="band rec" id="recepcion">
-  <div class="wrap">
+  <div class="wrap rv">
     <p class="lab">RECEPCIÓN</p>
     <p class="vn">La Cúpula Discotec</p>
-    <p class="va">Jr. Gamaniel Blanco 400, Cerro de Pasco</p>
+    <p class="va">Jr. Gamaniel Blanco 400, Cerro de Pasco<br><b style="color:#fff">Desde las 7:00 p. m.</b></p>
     <div class="acts">
       <a class="act" href="https://maps.app.goo.gl/ojG7ZUWr1JBcSoVE6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>Google Maps</b><small>Ver cómo llegar</small></span><em aria-hidden="true">→</em></a>
       <a class="act" href="https://waze.com/ul?ll=-10.6673557,-76.2576273&amp;navigate=yes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17.5c-1.5-.5-2.5-2-2.5-3.5C2.5 8.5 7 4 12.5 4S21.5 8 21.5 12.5c0 3.5-2.8 6-6.5 6h-5"/><circle cx="8" cy="19" r="1.8"/><circle cx="15.5" cy="19" r="1.8"/></svg><span><b>Waze</b><small>Ir en auto o taxi</small></span><em aria-hidden="true">→</em></a>
@@ -295,16 +320,17 @@ textarea.in{min-height:84px;resize:vertical}
     </div>
     <div class="share">
       <p>¿Conoces a alguien más que debería venir?</p>
-      <a class="wa" id="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Compartir por WhatsApp <span aria-hidden="true">→</span></a>
+      <a class="send wa" id="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>Compartir el link por WhatsApp</a>
     </div>
   </div>
 </section>
 
 <!-- ===== CIERRE ===== -->
 <style>
-.end{background:var(--navy2);color:#fff;padding-bottom:130px;overflow:hidden}
+.end{background:var(--navy2);color:#fff;padding-bottom:150px;overflow:hidden}
 .end h2{font:600 clamp(56px,14vw,96px)/1 "Caveat",cursive;letter-spacing:0;margin:0}
 .end p{font:600 13px "Jost";letter-spacing:.3em;color:#ffb3ba;margin:18px 0 0}
+@media(min-width:1100px){.end{padding-bottom:clamp(56px,9vw,96px)}}
 </style>
 <div class="stripes" aria-hidden="true"></div>
 <section class="band end">
@@ -313,44 +339,148 @@ textarea.in{min-height:84px;resize:vertical}
 </section>
 </main>
 
-<!-- ===== AYUDAS FLOTANTES ===== -->
+<!-- ===== PANEL LATERAL: CONFIRMAR (fijo a la derecha en PC, hoja deslizable en celular) ===== -->
 <style>
-.hint,.bar{position:fixed;left:50%;bottom:16px;z-index:10;transform:translate(-50%,160%);transition:transform .45s cubic-bezier(.2,.7,.2,1);box-shadow:0 12px 30px -10px rgba(0,0,0,.55)}
-.hint.on,.bar.on{transform:translate(-50%,0)}
-.hint{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:999px;background:var(--navy);color:#fff;font:600 14px "Jost";white-space:nowrap;cursor:pointer}
-.hint svg{width:18px;height:18px;animation:bob 1.5s ease-in-out infinite}@keyframes bob{50%{transform:translateY(3px)}}
-.bar{display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(12,26,72,.96)}
-.bar a{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 15px;border-radius:999px;color:#fff;text-decoration:none;font:600 14px "Jost";white-space:nowrap}
-.bar a.r{background:var(--red)}
-.bar a:not(.r):hover,.bar a:focus-visible{background:rgba(255,255,255,.14);outline:none}.bar svg{width:17px;height:17px}
-@media(max-width:360px){.bar a{padding:0 11px;font-size:13px}}
+.fl{display:block;font:600 14px "Jost";margin:0 0 6px;color:var(--ink)}
+.fl small{font-weight:400;color:var(--soft)}
+.in{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:16px "Jost";color:var(--ink);background:#fff;margin-bottom:18px}
+.in:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(79,143,220,.25)}
+textarea.in{min-height:76px;resize:vertical}
+.step{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.step button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--navy);background:#fff;color:var(--navy);font:600 24px/1 "Jost";cursor:pointer}
+.step button:hover{background:var(--navy);color:#fff}
+.step output{min-width:56px;text-align:center;font:700 30px "Cinzel",serif}
+.err{color:var(--red2);font-weight:500;margin:10px 0 0;min-height:1em;font-size:15px}
+
+.panel{position:fixed;z-index:30;background:#fff;color:var(--ink);overflow-y:auto;overscroll-behavior:contain}
+.ph{position:relative;padding:26px 22px 22px;background:radial-gradient(120% 110% at 50% 0%,#20388a,var(--navy2));color:#fff;text-align:center}
+.ph .lab{color:#ffb3ba;margin:0 0 6px}
+.pt{font:700 25px/1.15 "Cinzel",serif;margin:0}
+.pm{margin:8px 0 0;color:#c8d4f5;font-size:15px}
+.pc{display:inline-flex;align-items:baseline;gap:10px;margin-top:16px;padding:6px 18px;border-radius:999px;background:rgba(255,255,255,.1)}
+.pc b{font:700 26px "Cinzel",serif;font-variant-numeric:tabular-nums}.pc span{font-size:14px;color:#c8d4f5}
+.pclose{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font:400 28px/1 "Jost";cursor:pointer}
+.grab{display:block;width:46px;height:5px;border-radius:3px;background:rgba(255,255,255,.45);margin:-12px auto 14px}
+.pb{padding:22px 22px calc(26px + env(safe-area-inset-bottom))}
+.ok{text-align:center;padding:6px 0}
+.ok .big{font:600 clamp(36px,8vw,44px)/1.05 "Caveat",cursive;color:var(--red);margin:0}
+.ok p{margin:10px 0 0;color:var(--soft)}
+.ok .pase{display:inline-block;margin:16px 0 18px;padding:8px 18px;border-radius:999px;background:var(--snow);color:var(--ink);font:600 15px "Jost";letter-spacing:.08em}
+.ok .lnk{display:block;width:100%;margin-top:8px;background:none;border:0;color:var(--navy);font:600 15px "Jost";text-decoration:underline;cursor:pointer;min-height:44px}
+.pf{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--soft);text-align:center}
+.pf a{color:var(--navy);font-weight:600}
+
+@media (min-width:1100px){
+  .panel{top:0;right:0;bottom:0;width:var(--side);border-left:1px solid var(--line);box-shadow:-24px 0 40px -34px rgba(19,36,94,.6)}
+  .pclose,.grab,.scrim,.bar{display:none!important}
+  .panel.flash{animation:flash 1.2s ease}
+  @keyframes flash{30%{box-shadow:inset 0 0 0 4px var(--red),-24px 0 40px -34px rgba(19,36,94,.6)}}
+}
+@media (max-width:1099px){
+  .panel{left:0;right:0;bottom:0;max-height:92dvh;border-radius:24px 24px 0 0;transform:translateY(105%);visibility:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s .45s;box-shadow:0 -20px 50px -10px rgba(0,0,0,.45)}
+  .panel.open{transform:none;visibility:visible;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+  .ph{border-radius:24px 24px 0 0}
+  .panel>.wrapin{max-width:520px;margin:0 auto}
+}
+.scrim{position:fixed;inset:0;z-index:29;background:rgba(8,16,44,.6);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.scrim.on{opacity:1;visibility:visible;transition:opacity .3s}
+
+/* barra fija en celular */
+.bar{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:20;display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:6px;padding:6px;border-radius:20px;background:rgba(12,26,72,.97);box-shadow:0 14px 34px -10px rgba(0,0,0,.6);transform:translateY(160%);transition:transform .45s cubic-bezier(.2,.7,.2,1);max-width:520px;margin:0 auto}
+.bar.on{transform:none}
+.bar>*{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:4px 6px;border:0;border-radius:14px;background:none;color:#fff;text-decoration:none;font:600 12px/1.15 "Jost";text-align:center;cursor:pointer}
+.bar>*:hover,.bar>*:focus-visible{background:rgba(255,255,255,.12);outline:none}
+.bar svg{width:20px;height:20px}
+.bar .r{flex-direction:row;gap:8px;background:var(--red);font-size:15px;box-shadow:0 8px 18px -8px rgba(208,32,47,.9)}
+.bar .r:hover{background:var(--red2)}
+.bar .r.done{background:#2e7d5b}
+
+/* visor de la imagen */
+.lb{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:18px;background:rgba(8,16,44,.88)}
+.lb[hidden]{display:none}
+.lbc{width:min(380px,100%);max-height:100%;overflow-y:auto;text-align:center;color:#fff}
+.lbc img{display:block;width:100%;max-height:62dvh;object-fit:contain;border-radius:12px;box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
+.lbc p{margin:14px 0 0;font-size:15px;color:#d5def7}
+.lbb{display:grid;gap:10px;margin-top:14px}
+.lbx{background:none;border:0;color:#fff;font:600 15px "Jost";text-decoration:underline;min-height:44px;cursor:pointer}
 </style>
-<button class="hint" id="hint" type="button">Desliza para ver más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="scrim" id="scrim"></div>
+<aside class="panel" id="panel" aria-label="Confirmar asistencia">
+  <div class="wrapin">
+  <div class="ph">
+    <span class="grab" aria-hidden="true"></span>
+    <button class="pclose" id="pclose" type="button" aria-label="Cerrar">×</button>
+    <p class="lab">¿VIENES?</p>
+    <p class="pt">Confirma tu asistencia</p>
+    <p class="pm">Viernes 18 de dic. · 7:00 p. m. · La Cúpula</p>
+    <div class="pc"><b class="js-nPer">–</b><span>personas confirmadas</span></div>
+  </div>
+  <div class="stripes" aria-hidden="true"></div>
+  <div class="pb">
+    <form id="form" novalidate>
+      <label class="fl" for="fNom">Tu nombre</label>
+      <input class="in" id="fNom" name="nombre" autocomplete="name" maxlength="60" placeholder="Ej. María Torres" required>
+      <span class="fl">¿Cuántas personas vienen? <small>(contándote a ti)</small></span>
+      <div class="step"><button type="button" id="menos" aria-label="Menos personas">−</button><output id="nOut" aria-live="polite">1</output><button type="button" id="mas" aria-label="Más personas">+</button></div>
+      <label class="fl" for="fDe">¿Quién te invitó?</label>
+      <select class="in" id="fDe" name="de"></select>
+      <label class="fl" for="fMsg">Mensaje para los graduados <small>(opcional)</small></label>
+      <textarea class="in" id="fMsg" name="mensaje" maxlength="300" placeholder="¡Felicidades, promo!"></textarea>
+      <button class="send" id="send" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Confirmar asistencia</span></button>
+      <p class="err" id="err" role="alert"></p>
+    </form>
+    <div class="ok" id="ok" hidden>
+      <p class="big" id="okT">¡Gracias!</p>
+      <p>Tu asistencia quedó registrada. ¡Te esperamos el viernes 18 a las 7:00 p. m.!</p>
+      <span class="pase" id="okP"></span>
+      <button class="send" id="okDl" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Descargar mi invitación</button>
+      <button class="lnk" id="otra" type="button">Confirmar a otra persona</button>
+    </div>
+    <p class="pf">¿Cómo llegar? <a href="#recepcion" id="pfRec">Ver ubicación</a></p>
+  </div>
+  </div>
+</aside>
+
 <nav class="bar" id="bar" aria-label="Accesos rápidos">
-  <a class="r" href="#confirmar">Confirmar</a>
+  <button class="r js-rsvp" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="js-ctaT">Confirmar asistencia</span></button>
+  <a href="#tarjeta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Invitación</a>
   <a href="#recepcion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Cómo llegar</a>
-  <a id="cal2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Agendar</a>
 </nav>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Tu invitación">
+  <div class="lbc">
+    <img id="lbImg" alt="Invitación personalizada de la Promoción LEX 2026">
+    <p id="lbTxt">¡Lista! Si no se descargó sola, mantén presionada la imagen y elige <b>Guardar imagen</b>.</p>
+    <div class="lbb">
+      <button class="send wa" id="lbSh" type="button" hidden>Enviar por WhatsApp</button>
+      <a class="send navy" id="lbDl">Descargar otra vez</a>
+      <button class="lbx" id="lbX" type="button">Cerrar</button>
+    </div>
+  </div>
+</div>
 
 <script>
 {
-const HORA = null; // cuando se confirme, ej. "20:00"
+const HORA = '19:00';            // hora de inicio (24 h)
+const HORA_TXT = '7:00 p. m.';
 const LINK = 'https://leonidveliz963-debug.github.io/lex2026/';
 const API = 'https://script.google.com/macros/s/AKfycbzi1VanvEcC-MNH99TAyrqT9JJgcKrJDBaQDyTj2LYFBr_GL7ScIg5_SoXeR0zqn8TkBg/exec';
 const NOMBRES = [
   ["Zulema Soledad","Aguilar Rosales"],["Leslie Jazmín","Basilio López"],["Yashier Abigaly","Espinal Atencio"],
   ["Aymé Melina","Flores Roque"],["Sabrina Nicolle","García Huacaico"],["Isabel Estefani","Huaranga Hinostroza"],
-  ["Lizeth Alexandra","Jiménez Quispe"],["Jefferson Piero","López Ureta"],["Brayan Yan Pier","Panduro Benio"],
+  ["Lizeth Alexandra","Jiménez Quispe"],["Jefferson Piero","López Ureta"],["Brayan Yan Pier","Panduro Benito"],
   ["Gloria Esther","Rutty Barrera"],["Joel","Valerio Morales"]];
 const $ = id => document.getElementById(id);
+const $$ = s => document.querySelectorAll(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pl = n => n === 1 ? '1 persona' : `${n} personas`;
 
 $('grid').innerHTML = NOMBRES.map(([n,a]) => `<div class="mem"><span class="ini">${n[0]}${a[0]}</span><div><b>${n}</b><small>${a}</small></div></div>`).join('');
 $('fDe').innerHTML = '<option value="">Selecciona…</option>' + NOMBRES.map(([n,a]) => `<option>${n.split(' ')[0]} ${a.split(' ')[0]}</option>`).join('') + '<option>Toda la promoción</option>';
 
 // confeti
 const COLS = ['#d0202f','#ffffff','#4f8fdc','#ff6b78','#9fc0ff'];
-document.querySelectorAll('.confetti').forEach(box => {
+$$('.confetti').forEach(box => {
   let h = '';
   for (let i = 0; i < +box.dataset.n; i++) {
     const w = 6 + Math.random()*6;
@@ -359,38 +489,36 @@ document.querySelectorAll('.confetti').forEach(box => {
   box.innerHTML = h;
 });
 
-// corona de laurel
-let w = '';
+// corona de laurel (se usa en la página y en la imagen)
+const hojas = [], arcos = [];
 for (const side of [-1, 1]) {
   const a0 = side < 0 ? 100 : 80, a1 = side < 0 ? 250 : -70, R = 82;
   const P = a => [100 + R*Math.cos(a*Math.PI/180), 100 + R*Math.sin(a*Math.PI/180)];
-  const [x0,y0] = P(a0), [x1,y1] = P(a1);
-  w += `<path d="M${x0} ${y0}A${R} ${R} 0 0 ${side<0?1:0} ${x1} ${y1}" fill="none" stroke="#fff" stroke-width="1.4"/>`;
+  arcos.push({ p0: P(a0), p1: P(a1), sweep: side < 0 ? 1 : 0, a0, a1 });
   for (let k = 0; k < 9; k++) {
     const a = a0 + (a1 - a0) * k / 8.4, [x,y] = P(a), dir = side < 0 ? a + 90 : a - 90, sc = 1 - k*0.045;
-    for (const off of [-38, 38]) w += `<ellipse transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(dir+off).toFixed(1)}) scale(${sc.toFixed(2)})" cx="11" cy="0" rx="11" ry="4.3" fill="${off<0?'#fff':(k%2?'#ff6b78':'#9fc0ff')}"/>`;
+    for (const off of [-38, 38]) hojas.push({ x, y, rot: dir + off, sc, fill: off < 0 ? '#fff' : (k%2 ? '#ff6b78' : '#9fc0ff') });
   }
 }
-$('wreath').innerHTML = w;
+$('wreath').innerHTML = arcos.map(a => `<path d="M${a.p0[0]} ${a.p0[1]}A82 82 0 0 ${a.sweep} ${a.p1[0]} ${a.p1[1]}" fill="none" stroke="#fff" stroke-width="1.4"/>`).join('') +
+  hojas.map(h => `<ellipse transform="translate(${h.x.toFixed(1)} ${h.y.toFixed(1)}) rotate(${h.rot.toFixed(1)}) scale(${h.sc.toFixed(2)})" cx="11" cy="0" rx="11" ry="4.3" fill="${h.fill}"/>`).join('');
 
 // contador regresivo
-const target = new Date(`2026-12-18T${HORA || '00:00'}:00-05:00`);
-if (HORA) { $('hora').hidden = false; $('hora').textContent = `Hora: ${HORA} h`; }
+const target = new Date(`2026-12-18T${HORA}:00-05:00`);
 const cdEls = ['cdD','cdH','cdM','cdS'].map($), pad = n => String(n).padStart(2,'0');
 const tick = () => {
   const t = Math.max(0, target - Date.now()) / 1000;
   [t/86400, t%86400/3600, t%3600/60, t%60].map(Math.floor).forEach((v,i) => cdEls[i].textContent = i ? pad(v) : v);
   if (t <= 0) $('cdl').textContent = '¡LLEGÓ EL GRAN DÍA!';
 };
-tick(); const timer = setInterval(tick, 1000);
+tick(); setInterval(tick, 1000);
 
 // calendario, WhatsApp, copiar
 const LUGAR = 'La Cúpula Discotec, Jr. Gamaniel Blanco 400, Cerro de Pasco';
-let dates = '20261218/20261219';
-if (HORA) { const f = d => d.toISOString().replace(/[-:]/g,'').slice(0,15) + 'Z'; dates = f(target) + '/' + f(new Date(+target + 5*3600e3)); }
-const cal = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent('Graduación Promoción LEX 2026') + '&dates=' + dates + '&location=' + encodeURIComponent(LUGAR) + '&details=' + encodeURIComponent('Invitación: ' + LINK);
-$('cal').href = cal; $('cal2').href = cal;
-$('wa').href = 'https://wa.me/?text=' + encodeURIComponent(`Te invito a la graduación de la Promoción LEX 2026, el viernes 18 de diciembre${HORA ? ' a las ' + HORA + ' h' : ''} en La Cúpula Discotec (Cerro de Pasco). Abre la invitación y confirma tu asistencia aquí: ${LINK}`);
+const fz = d => d.toISOString().replace(/[-:]/g,'').slice(0,15) + 'Z';
+$('cal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent('Graduación Promoción LEX 2026') + '&dates=' + fz(target) + '/' + fz(new Date(+target + 6*3600e3)) + '&location=' + encodeURIComponent(LUGAR) + '&details=' + encodeURIComponent('Invitación: ' + LINK);
+const WA_TXT = `Te invito a la graduación de la Promoción LEX 2026, el viernes 18 de diciembre a las ${HORA_TXT} en La Cúpula Discotec (Cerro de Pasco). Abre la invitación y confirma tu asistencia aquí: ${LINK}`;
+$('wa').href = 'https://wa.me/?text=' + encodeURIComponent(WA_TXT);
 $('copy').addEventListener('click', async () => {
   const t = $('copyT');
   try { await navigator.clipboard.writeText('Jr. Gamaniel Blanco 400, Cerro de Pasco (La Cúpula Discotec)'); t.textContent = '¡Dirección copiada!'; $('copy').classList.add('done'); }
@@ -398,61 +526,233 @@ $('copy').addEventListener('click', async () => {
   setTimeout(() => { t.textContent = 'Copiar dirección'; $('copy').classList.remove('done'); }, 2600);
 });
 
-// confirmaciones
+// ===== imagen de invitación =====
+const W = 1080, H = 1920, cv = $('cv'), cx = cv.getContext('2d');
+const foto = new Image(); foto.src = 'foto.jpg';
+const listo = Promise.all([
+  new Promise(r => { foto.complete && foto.naturalWidth ? r() : (foto.onload = foto.onerror = r); }),
+  Promise.all(['700 90px Cinzel','600 40px Cinzel','italic 500 90px "Cormorant Garamond"','600 60px Caveat','600 30px Jost','500 30px Jost'].map(f => document.fonts.load(f))).catch(() => {})
+]);
+const spaced = (c, t, x, y, ls) => {
+  const ch = [...t], ws = ch.map(k => c.measureText(k).width);
+  let p = x - (ws.reduce((s,v) => s+v, 0) + ls*(ch.length-1)) / 2;
+  const al = c.textAlign; c.textAlign = 'left';
+  ch.forEach((k,i) => { c.fillText(k, p, y); p += ws[i] + ls; });
+  c.textAlign = al;
+};
+const rrect = (c, x, y, w, h, r) => { c.beginPath(); c.moveTo(x+r,y); c.arcTo(x+w,y,x+w,y+h,r); c.arcTo(x+w,y+h,x,y+h,r); c.arcTo(x,y+h,x,y,r); c.arcTo(x,y,x+w,y,r); c.closePath(); };
+function dibujar(nombre, n) {
+  const c = cx; c.save(); c.textAlign = 'center'; c.textBaseline = 'alphabetic';
+  // fondo
+  let g = c.createRadialGradient(540, 520, 60, 540, 700, 1400); g.addColorStop(0, '#22409a'); g.addColorStop(.55, '#13245e'); g.addColorStop(1, '#0a1540');
+  c.fillStyle = g; c.fillRect(0, 0, W, H);
+  // confeti fijo
+  let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 60; i++) { const x = i % 2 ? 60 + rnd()*110 : W - 60 - rnd()*110, y = 160 + rnd()*(H - 320), w = 10 + rnd()*10; c.save(); c.translate(x, y); c.rotate(rnd()*6.28); c.globalAlpha = .35 + rnd()*.4; c.fillStyle = COLS[i % COLS.length]; c.fillRect(-w/2, -w*.8, w, w*1.6); c.restore(); }
+  // marco de correo aéreo
+  const F = 30; c.save(); c.beginPath(); c.rect(0, 0, W, H); c.rect(F, F, W-2*F, H-2*F); c.clip('evenodd');
+  const sc4 = ['#d0202f','#ffffff','#13245e','#ffffff']; let k = 0;
+  for (let x = -H; x < W + H; x += 26) { c.fillStyle = sc4[k++ % 4]; c.beginPath(); c.moveTo(x, 0); c.lineTo(x+26, 0); c.lineTo(x+26-H, H); c.lineTo(x-H, H); c.fill(); }
+  c.restore();
+  c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 2; c.strokeRect(F+14, F+14, W-2*F-28, H-2*F-28);
+  // encabezado
+  c.fillStyle = '#ffb3ba'; c.font = '600 28px Jost'; spaced(c, 'PROMOCIÓN 2026', 540, 128, 12);
+  // corona
+  c.save(); c.translate(540 - 145, 322 - 145); c.scale(1.45, 1.45);
+  c.strokeStyle = '#fff'; c.lineWidth = 1.4;
+  arcos.forEach(a => { c.beginPath(); c.arc(100, 100, 82, a.a0*Math.PI/180, a.a1*Math.PI/180, a.sweep === 1 ? false : true); c.stroke(); });
+  hojas.forEach(h => { c.save(); c.translate(h.x, h.y); c.rotate(h.rot*Math.PI/180); c.scale(h.sc, h.sc); c.fillStyle = h.fill; c.beginPath(); c.ellipse(11, 0, 11, 4.3, 0, 0, 6.2832); c.fill(); c.restore(); });
+  c.restore();
+  c.fillStyle = '#fff'; c.font = '700 92px Cinzel'; spaced(c, 'LEX', 540, 345, 6);
+  c.fillStyle = '#ffb3ba'; c.font = '600 22px Jost'; spaced(c, '2026', 540, 395, 9);
+  c.fillStyle = '#fff'; c.font = 'italic 500 104px "Cormorant Garamond"'; c.fillText('Nos graduamos', 540, 580);
+  // foto polaroid
+  c.save(); c.translate(540, 900); c.rotate(-1.6*Math.PI/180);
+  c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 40; c.shadowOffsetY = 18;
+  c.fillStyle = '#fff'; c.fillRect(-420, -270, 840, 560);
+  c.shadowColor = 'transparent';
+  const fw = 812, fh = 470, fx = -406, fy = -256;
+  if (foto.naturalWidth) {
+    const r = fw / fh, ir = foto.naturalWidth / foto.naturalHeight;
+    let sw = foto.naturalWidth, sh = foto.naturalHeight, sx = 0, sy = 0;
+    if (ir > r) { sw = sh * r; sx = (foto.naturalWidth - sw) / 2; } else { sh = sw / r; sy = (foto.naturalHeight - sh) / 2; }
+    c.drawImage(foto, sx, sy, sw, sh, fx, fy, fw, fh);
+  } else { c.fillStyle = '#e8ecf6'; c.fillRect(fx, fy, fw, fh); }
+  c.fillStyle = '#13245e'; c.font = '600 56px Caveat'; c.fillText('¡Lo logramos!', 0, 268);
+  c.globalAlpha = .9; c.fillStyle = '#d0202f'; c.save(); c.translate(-400, -268); c.rotate(-.42); c.fillRect(-70, -20, 140, 40); c.restore();
+  c.fillStyle = '#4f8fdc'; c.save(); c.translate(400, -268); c.rotate(.38); c.fillRect(-70, -20, 140, 40); c.restore();
+  c.restore();
+  // tarjeta con el nombre
+  const cy0 = 1232, ch = 372;
+  c.save(); c.shadowColor = 'rgba(0,0,0,.4)'; c.shadowBlur = 40; c.shadowOffsetY = 16; c.fillStyle = '#fff'; rrect(c, 90, cy0, 900, ch, 30); c.fill(); c.restore();
+  c.save(); rrect(c, 90, cy0, 900, ch, 30); c.clip(); c.fillStyle = '#d0202f'; c.fillRect(90, cy0, 900, 12); c.restore();
+  c.fillStyle = '#d0202f'; c.font = '600 27px Jost'; spaced(c, 'INVITACIÓN ESPECIAL PARA', 540, cy0 + 78, 9);
+  const nom = (nombre || '').trim(), vacio = !nom;
+  c.fillStyle = vacio ? '#a3acc8' : '#13245e';
+  let fs = 92, txt = vacio ? 'Nombre del invitado' : nom;
+  const fnt = z => `italic 500 ${z}px "Cormorant Garamond"`;
+  c.font = fnt(fs); while (c.measureText(txt).width > 800 && fs > 64) { fs -= 2; c.font = fnt(fs); }
+  if (c.measureText(txt).width <= 800) c.fillText(txt, 540, cy0 + 182);
+  else {
+    const pal = txt.split(/\s+/); let l1 = '', i = 0;
+    while (i < pal.length && c.measureText((l1 + ' ' + pal[i]).trim()).width <= 800) l1 = (l1 + ' ' + pal[i++]).trim();
+    if (!l1) { l1 = pal[0]; i = 1; }
+    let l2 = pal.slice(i).join(' ');
+    while (l2 && c.measureText(l2 + '…').width > 800) l2 = l2.slice(0, -1);
+    if (i < pal.length && l2 !== pal.slice(i).join(' ')) l2 += '…';
+    c.fillText(l1, 540, cy0 + 152); c.fillText(l2, 540, cy0 + 222);
+  }
+  c.strokeStyle = '#dde2ef'; c.lineWidth = 2; c.setLineDash([2, 10]); c.lineCap = 'round';
+  c.beginPath(); c.moveTo(190, cy0 + 252); c.lineTo(890, cy0 + 252); c.stroke(); c.setLineDash([]);
+  // pase
+  const num = String(n), pal2 = n === 1 ? 'PERSONA' : 'PERSONAS';
+  c.font = '600 30px Jost'; const wA = c.measureText('PASE PARA').width + 8*8, wC = c.measureText(pal2).width + 8*(pal2.length-1);
+  c.font = '700 60px Cinzel'; const wB = c.measureText(num).width;
+  const gap = 24, tot = wA + wB + wC + gap*2 + 70, px = 540 - tot/2, py = cy0 + 278;
+  c.fillStyle = '#13245e'; rrect(c, px, py, tot, 70, 35); c.fill();
+  let xx = px + 35;
+  c.fillStyle = '#fff'; c.font = '600 30px Jost'; spaced(c, 'PASE PARA', xx + wA/2, py + 46, 8); xx += wA + gap;
+  c.fillStyle = '#ff8a94'; c.font = '700 60px Cinzel'; c.fillText(num, xx + wB/2, py + 57); xx += wB + gap;
+  c.fillStyle = '#fff'; c.font = '600 30px Jost'; spaced(c, pal2, xx + wC/2, py + 46, 8);
+  // datos del evento
+  c.fillStyle = '#fff'; c.font = '600 34px Jost'; spaced(c, 'VIERNES 18 DE DICIEMBRE · 7:00 P. M.', 540, 1690, 4);
+  c.font = '700 50px Cinzel'; c.fillText('La Cúpula Discotec', 540, 1758);
+  c.fillStyle = '#c8d4f5'; c.font = '500 29px Jost'; c.fillText('Jr. Gamaniel Blanco 400 · Cerro de Pasco', 540, 1806);
+  c.fillStyle = '#ffb3ba'; c.font = '600 60px Caveat'; c.fillText('¡Te esperamos!', 540, 1868);
+  c.restore();
+}
+let iN = 1, pend = 0;
+const setI = v => { iN = Math.max(1, Math.min(10, v)); $('iOut').textContent = iN; repintar(); };
+const repintar = () => { cancelAnimationFrame(pend); pend = requestAnimationFrame(() => dibujar($('iNom').value, iN)); };
+$('iMenos').addEventListener('click', () => setI(iN - 1));
+$('iMas').addEventListener('click', () => setI(iN + 1));
+$('iNom').addEventListener('input', () => { $('iErr').textContent = ''; repintar(); });
+listo.then(repintar); dibujar('', 1);
+
+const nombreArchivo = nom => 'Invitacion LEX 2026 - ' + nom.replace(/[^\p{L}\p{N} ]+/gu, '').trim().slice(0, 40) + '.jpg';
+const blobDe = () => new Promise(r => cv.toBlob(r, 'image/jpeg', .92));
+let urlPrev = null, archivo = null;
+const puedeCompartir = f => { try { return !!(navigator.canShare && navigator.canShare({ files: [f] })); } catch (e) { return false; } };
+if (puedeCompartir(new File([new Blob(['x'], { type: 'image/jpeg' })], 'x.jpg', { type: 'image/jpeg' }))) $('iSh').hidden = false;
+async function generar(nom, n) {
+  await listo; dibujar(nom, n);
+  const b = await blobDe();
+  if (urlPrev) URL.revokeObjectURL(urlPrev);
+  urlPrev = URL.createObjectURL(b);
+  archivo = new File([b], nombreArchivo(nom), { type: 'image/jpeg' });
+  return urlPrev;
+}
+const compartir = async () => {
+  if (!archivo) return;
+  try { await navigator.share({ files: [archivo], text: WA_TXT }); } catch (e) {}
+};
+async function descargarYMostrar(nom, n) {
+  const u = await generar(nom, n);
+  const a = document.createElement('a'); a.href = u; a.download = archivo.name; document.body.appendChild(a); a.click(); a.remove();
+  $('lbImg').src = u; $('lbDl').href = u; $('lbDl').download = archivo.name;
+  $('lbSh').hidden = !puedeCompartir(archivo);
+  $('lb').hidden = false; document.body.style.overflow = 'hidden';
+}
+const pedirNombre = () => { const nom = $('iNom').value.trim(); if (nom.length < 2) { $('iErr').textContent = 'Escribe el nombre del invitado.'; $('iNom').focus(); return null; } return nom; };
+$('iDl').addEventListener('click', () => { const nom = pedirNombre(); if (nom) descargarYMostrar(nom, iN); });
+$('iSh').addEventListener('click', async () => { const nom = pedirNombre(); if (!nom) return; await generar(nom, iN); compartir(); });
+$('lbSh').addEventListener('click', compartir);
+const cerrarLb = () => { $('lb').hidden = true; if (!panel.classList.contains('open')) document.body.style.overflow = ''; };
+$('lbX').addEventListener('click', cerrarLb);
+$('lb').addEventListener('click', e => { if (e.target === $('lb')) cerrarLb(); });
+
+// ===== panel de confirmación =====
+const panel = $('panel'), scrim = $('scrim'), bar = $('bar');
+const esPC = matchMedia('(min-width:1100px)');
+const ajustarPanel = () => { panel.inert = !esPC.matches && !panel.classList.contains('open'); };
+const abrirPanel = () => {
+  if (esPC.matches) {
+    panel.classList.remove('flash'); void panel.offsetWidth; panel.classList.add('flash');
+    if (!$('form').hidden) setTimeout(() => $('fNom').focus({ preventScroll: true }), 50);
+    return;
+  }
+  panel.classList.add('open'); scrim.classList.add('on'); bar.classList.remove('on');
+  document.body.style.overflow = 'hidden'; ajustarPanel();
+  setTimeout(() => { if (!$('form').hidden) $('fNom').focus({ preventScroll: true }); }, 450);
+};
+const cerrarPanel = () => {
+  if (!panel.classList.contains('open')) return;
+  panel.classList.remove('open'); scrim.classList.remove('on'); document.body.style.overflow = ''; ajustarPanel(); upd();
+};
+$$('.js-rsvp').forEach(b => b.addEventListener('click', abrirPanel));
+$('pclose').addEventListener('click', cerrarPanel); scrim.addEventListener('click', cerrarPanel);
+$('pfRec').addEventListener('click', cerrarPanel);
+addEventListener('keydown', e => { if (e.key === 'Escape') { if (!$('lb').hidden) cerrarLb(); else cerrarPanel(); } });
+esPC.addEventListener ? esPC.addEventListener('change', () => { cerrarPanel(); ajustarPanel(); }) : 0;
+ajustarPanel();
+
 let personas = 1;
 const setN = v => { personas = Math.max(1, Math.min(10, v)); $('nOut').textContent = personas; };
 $('menos').addEventListener('click', () => setN(personas - 1));
 $('mas').addEventListener('click', () => setN(personas + 1));
 const render = d => {
   if (!d || typeof d.personas !== 'number') return;
-  $('nPer').textContent = d.personas;
-  $('nConf').textContent = d.confirmaciones === 1 ? '1 confirmación' : `${d.confirmaciones} confirmaciones`;
+  $$('.js-nPer').forEach(e => e.textContent = d.personas);
+  $$('.js-nConf').forEach(e => e.textContent = d.confirmaciones === 1 ? '1 confirmación' : `${d.confirmaciones} confirmaciones`);
   const r = (d.recientes || []).slice(0, 8);
   $('who').innerHTML = r.length ? 'Ya confirmaron: ' + r.map(n => `<em>${esc(n)}</em>`).join(', ') + (d.confirmaciones > r.length ? ` y ${d.confirmaciones - r.length} más` : '') : 'Sé el primero en confirmar.';
   const m = d.mensajes || [];
   $('wallBox').hidden = !m.length;
   $('wall').innerHTML = m.map(x => `<div class="note"><p>“${esc(x.m)}”</p><b>— ${esc(x.n)}</b></div>`).join('');
 };
-const cargar = () => fetch(API).then(r => r.json()).then(render).catch(() => { $('nConf').textContent = 'Conteo en vivo'; });
-cargar(); const poll = setInterval(() => { if (!document.hidden) cargar(); }, 45000);
+const cargar = () => fetch(API).then(r => r.json()).then(render).catch(() => { $$('.js-nConf').forEach(e => e.textContent = 'Conteo en vivo'); });
+cargar(); setInterval(() => { if (!document.hidden) cargar(); }, 45000);
 
-const mostrarOk = nombre => { $('form').hidden = true; $('ok').hidden = false; $('okT').textContent = `¡Gracias, ${nombre.split(' ')[0]}!`; };
-try { const prev = JSON.parse(localStorage.getItem('lex26-rsvp') || 'null'); if (prev && prev.nombre) mostrarOk(prev.nombre); } catch (e) {}
-$('otra').addEventListener('click', () => { $('ok').hidden = true; $('form').hidden = false; $('form').reset(); setN(1); $('fNom').focus(); });
+let yo = null;
+const mostrarOk = (nombre, n) => {
+  yo = { nombre, personas: n || 1 };
+  $('form').hidden = true; $('ok').hidden = false;
+  $('okT').textContent = `¡Gracias, ${nombre.split(' ')[0]}!`;
+  $('okP').textContent = 'Pase para ' + pl(yo.personas);
+  $$('.js-ctaT').forEach(e => e.textContent = 'Ya confirmaste ✓');
+  $$('.bar .r').forEach(e => e.classList.add('done'));
+  if (!$('iNom').value) { $('iNom').value = nombre; setI(yo.personas); }
+};
+try { const prev = JSON.parse(localStorage.getItem('lex26-rsvp') || 'null'); if (prev && prev.nombre) mostrarOk(prev.nombre, prev.personas); } catch (e) {}
+$('okDl').addEventListener('click', () => { if (yo) descargarYMostrar(yo.nombre, yo.personas); });
+$('otra').addEventListener('click', () => {
+  $('ok').hidden = true; $('form').hidden = false; $('form').reset(); setN(1); $('fNom').focus();
+  $$('.js-ctaT').forEach(e => e.textContent = 'Confirmar asistencia'); $$('.bar .r').forEach(e => e.classList.remove('done'));
+});
 $('form').addEventListener('submit', async ev => {
   ev.preventDefault();
   const nombre = $('fNom').value.trim();
   if (nombre.length < 2) { $('err').textContent = 'Escribe tu nombre, por favor.'; $('fNom').focus(); return; }
-  $('err').textContent = ''; $('send').disabled = true; $('send').textContent = 'Enviando…';
+  const btn = $('send').querySelector('span');
+  $('err').textContent = ''; $('send').disabled = true; btn.textContent = 'Enviando…';
   try {
     const r = await fetch(API, { method: 'POST', body: JSON.stringify({ nombre, personas, de: $('fDe').value, mensaje: $('fMsg').value.trim() }) });
     const d = await r.json();
     if (!d.ok) throw new Error(d.error || 'error');
-    render(d); mostrarOk(nombre);
-    try { localStorage.setItem('lex26-rsvp', JSON.stringify({ nombre })); } catch (e) {}
+    render(d); $('iNom').value = ''; mostrarOk(nombre, personas);
+    try { localStorage.setItem('lex26-rsvp', JSON.stringify({ nombre, personas })); } catch (e) {}
   } catch (e) {
     $('err').textContent = 'No se pudo enviar. Revisa tu conexión e inténtalo otra vez.';
-  } finally { $('send').disabled = false; $('send').textContent = 'Confirmar asistencia'; }
+  } finally { $('send').disabled = false; btn.textContent = 'Confirmar asistencia'; }
 });
 
-// abrir sobre y ayudas
-const intro = $('intro'), hint = $('hint'), bar = $('bar');
-let opened = false, hideBar = false;
+// ===== abrir sobre, barra y animaciones =====
+const intro = $('intro');
+let opened = false;
 const abrir = () => {
   if (opened) return; opened = true;
   intro.classList.add('open');
-  setTimeout(() => { intro.classList.add('gone'); document.body.style.overflow = ''; }, 1700);
-  setTimeout(() => { if (scrollY < 80) hint.classList.add('on'); }, 2600);
+  setTimeout(() => { intro.classList.add('gone'); document.body.style.overflow = ''; upd(); }, 1700);
 };
 document.body.style.overflow = 'hidden';
 intro.addEventListener('click', abrir);
 addEventListener('keydown', e => { if (!opened && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); abrir(); } });
-const upd = () => { if (scrollY > 80) hint.classList.remove('on'); bar.classList.toggle('on', opened && scrollY > 600 && !hideBar); };
+function upd() {
+  bar.classList.toggle('on', opened && !panel.classList.contains('open'));
+}
 addEventListener('scroll', upd, { passive: true });
-const seen = new Set();
-const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); hideBar = seen.size > 0; upd(); });
-io.observe($('confirmar')); io.observe($('recepcion'));
-hint.addEventListener('click', () => scrollBy({ top: innerHeight * .8, behavior: 'smooth' }));
+const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); rv.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+$$('.rv').forEach(el => rv.observe(el));
 }
 </script>
 </body>
