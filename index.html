@@ -255,32 +255,45 @@ h2{font:700 clamp(28px,6vw,40px)/1.12 "Cinzel",serif;margin:0 0 10px;letter-spac
 <!-- ===== DESCARGAR INVITACIÓN ===== -->
 <style>
 .tarjeta{background:#fff}
-.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(22px,5vw,48px);align-items:center;max-width:760px;margin:34px auto 0;text-align:left}
+.tarjeta{background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--snow) 100%)}
+.tg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(22px,5vw,48px);align-items:start;max-width:780px;margin:34px auto 0;text-align:left}
 @media(max-width:700px){.tg{grid-template-columns:1fr}}
-.tf{background:var(--snow);border-radius:20px;padding:clamp(20px,4vw,28px);border-top:6px solid var(--navy)}
+.tf{position:relative;background:#fff;border-radius:22px;padding:clamp(22px,4vw,30px);border:1px solid var(--line);box-shadow:0 24px 48px -30px rgba(19,36,94,.55);overflow:hidden}
+.tf::before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:repeating-linear-gradient(-45deg,var(--red) 0 10px,#fff 10px 20px,var(--navy) 20px 30px,#fff 30px 40px)}
+.tf .fl{display:flex;align-items:center;gap:10px;margin-top:4px}
+.num{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font:700 13px "Jost"}
+.tf .fl:nth-of-type(2n) .num{background:var(--red)}
+.tf .in{background:var(--snow)}.tf .in:focus{background:#fff}
+#iDeOtro{margin-top:-8px}
 .tp{position:relative;width:100%;max-width:300px;margin:0 auto}
-.tp canvas{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 26px 50px -24px rgba(19,36,94,.75),0 2px 6px rgba(19,36,94,.15)}
-.tp small{display:block;text-align:center;margin-top:10px;color:var(--soft);font-size:13px;letter-spacing:.14em}
-.tbtn{display:grid;gap:10px;margin-top:6px}
+@media(min-width:701px){.tp{position:sticky;top:24px}}
+.tp canvas{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 30px 56px -24px rgba(19,36,94,.8),0 2px 6px rgba(19,36,94,.15);transition:transform .3s}
+.tp:hover canvas{transform:translateY(-3px) rotate(-.6deg)}
+.tag{position:absolute;top:-12px;right:-10px;z-index:1;padding:6px 14px;border-radius:999px;background:var(--red);color:#fff;font:600 12px "Jost";letter-spacing:.14em;box-shadow:0 8px 16px -8px rgba(208,32,47,.9);transform:rotate(4deg)}
+.tp small{display:block;text-align:center;margin-top:12px;color:var(--soft);font-size:13px}
+.tbtn{display:grid;gap:10px;margin-top:8px}
 </style>
 <section class="band tarjeta" id="tarjeta">
   <div class="wrap rv">
     <p class="lab">TU INVITACIÓN</p>
     <h2>Descarga tu invitación</h2>
-    <p class="sub">Escribe el nombre del invitado y cuántas personas van. Se arma una imagen lista para guardar o mandar por WhatsApp.</p>
+    <p class="sub">Pon el nombre del invitado, cuántas personas van y quién lo invita. Se arma una imagen lista para guardar o mandar por WhatsApp.</p>
     <div class="tg">
       <div class="tf">
-        <label class="fl" for="iNom">Nombre del invitado</label>
+        <label class="fl" for="iNom"><span class="num">1</span>Nombre del invitado</label>
         <input class="in" id="iNom" maxlength="60" autocomplete="name" placeholder="Ej. Familia Torres">
-        <span class="fl">¿Cuántas personas? <small>(contándolo a él/ella)</small></span>
+        <span class="fl"><span class="num">2</span>¿Cuántas personas? <small>(contándolo a él/ella)</small></span>
         <div class="step"><button type="button" id="iMenos" aria-label="Menos personas">−</button><output id="iOut" aria-live="polite">1</output><button type="button" id="iMas" aria-label="Más personas">+</button></div>
+        <label class="fl" for="iDe"><span class="num">3</span>¿Quién lo invita? <small>(opcional)</small></label>
+        <select class="in" id="iDe"></select>
+        <input class="in" id="iDeOtro" maxlength="40" placeholder="Escribe quién invita" hidden>
         <div class="tbtn">
           <button class="send" id="iDl" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>Descargar imagen</button>
           <button class="send wa" id="iSh" type="button" hidden><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>Enviar por WhatsApp</button>
         </div>
         <p class="err" id="iErr" role="alert"></p>
       </div>
-      <div class="tp"><canvas id="cv" width="1080" height="1920" aria-label="Vista previa de la invitación"></canvas><small>VISTA PREVIA</small></div>
+      <div class="tp"><span class="tag">ASÍ SE VERÁ</span><canvas id="cv" width="1080" height="1920" aria-label="Vista previa de la invitación"></canvas><small>Se actualiza mientras escribes</small></div>
     </div>
   </div>
 </section>
@@ -477,6 +490,7 @@ const pl = n => n === 1 ? '1 persona' : `${n} personas`;
 
 $('grid').innerHTML = NOMBRES.map(([n,a]) => `<div class="mem"><span class="ini">${n[0]}${a[0]}</span><div><b>${n}</b><small>${a}</small></div></div>`).join('');
 $('fDe').innerHTML = '<option value="">Selecciona…</option>' + NOMBRES.map(([n,a]) => `<option>${n.split(' ')[0]} ${a.split(' ')[0]}</option>`).join('') + '<option>Toda la promoción</option>';
+$('iDe').innerHTML = '<option value="">Sin indicar</option>' + NOMBRES.map(([n,a]) => `<option value="${n.split(' ')[0]} ${a}">${n.split(' ')[0]} ${a}</option>`).join('') + '<option value="todos">Toda la promoción</option><option value="otro">Otra persona…</option>';
 
 // confeti
 const COLS = ['#d0202f','#ffffff','#4f8fdc','#ff6b78','#9fc0ff'];
@@ -541,7 +555,8 @@ const spaced = (c, t, x, y, ls) => {
   c.textAlign = al;
 };
 const rrect = (c, x, y, w, h, r) => { c.beginPath(); c.moveTo(x+r,y); c.arcTo(x+w,y,x+w,y+h,r); c.arcTo(x+w,y+h,x,y+h,r); c.arcTo(x,y+h,x,y,r); c.arcTo(x,y,x+w,y,r); c.closePath(); };
-function dibujar(nombre, n) {
+function dibujar(nombre, n, de) {
+  de = (de || '').trim();
   const c = cx; c.save(); c.textAlign = 'center'; c.textBaseline = 'alphabetic';
   // fondo
   let g = c.createRadialGradient(540, 520, 60, 540, 700, 1400); g.addColorStop(0, '#22409a'); g.addColorStop(.55, '#13245e'); g.addColorStop(1, '#0a1540');
@@ -567,7 +582,7 @@ function dibujar(nombre, n) {
   c.fillStyle = '#ffb3ba'; c.font = '600 22px Jost'; spaced(c, '2026', 540, 395, 9);
   c.fillStyle = '#fff'; c.font = 'italic 500 104px "Cormorant Garamond"'; c.fillText('Nos graduamos', 540, 580);
   // foto polaroid
-  c.save(); c.translate(540, 900); c.rotate(-1.6*Math.PI/180);
+  c.save(); c.translate(540, 886); c.rotate(-1.6*Math.PI/180);
   c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 40; c.shadowOffsetY = 18;
   c.fillStyle = '#fff'; c.fillRect(-420, -270, 840, 560);
   c.shadowColor = 'transparent';
@@ -583,16 +598,16 @@ function dibujar(nombre, n) {
   c.fillStyle = '#4f8fdc'; c.save(); c.translate(400, -268); c.rotate(.38); c.fillRect(-70, -20, 140, 40); c.restore();
   c.restore();
   // tarjeta con el nombre
-  const cy0 = 1232, ch = 372;
+  const ch = de ? 440 : 372, cy0 = de ? 1192 : 1222, O = de ? { l: 72, n: 170, n1: 142, n2: 208, d: 238, p: 258 } : { l: 78, n: 182, n1: 152, n2: 222, d: 252, p: 278 };
   c.save(); c.shadowColor = 'rgba(0,0,0,.4)'; c.shadowBlur = 40; c.shadowOffsetY = 16; c.fillStyle = '#fff'; rrect(c, 90, cy0, 900, ch, 30); c.fill(); c.restore();
   c.save(); rrect(c, 90, cy0, 900, ch, 30); c.clip(); c.fillStyle = '#d0202f'; c.fillRect(90, cy0, 900, 12); c.restore();
-  c.fillStyle = '#d0202f'; c.font = '600 27px Jost'; spaced(c, 'INVITACIÓN ESPECIAL PARA', 540, cy0 + 78, 9);
+  c.fillStyle = '#d0202f'; c.font = '600 27px Jost'; spaced(c, 'INVITACIÓN ESPECIAL PARA', 540, cy0 + O.l, 9);
   const nom = (nombre || '').trim(), vacio = !nom;
   c.fillStyle = vacio ? '#a3acc8' : '#13245e';
   let fs = 92, txt = vacio ? 'Nombre del invitado' : nom;
   const fnt = z => `italic 500 ${z}px "Cormorant Garamond"`;
   c.font = fnt(fs); while (c.measureText(txt).width > 800 && fs > 64) { fs -= 2; c.font = fnt(fs); }
-  if (c.measureText(txt).width <= 800) c.fillText(txt, 540, cy0 + 182);
+  if (c.measureText(txt).width <= 800) c.fillText(txt, 540, cy0 + O.n);
   else {
     const pal = txt.split(/\s+/); let l1 = '', i = 0;
     while (i < pal.length && c.measureText((l1 + ' ' + pal[i]).trim()).width <= 800) l1 = (l1 + ' ' + pal[i++]).trim();
@@ -600,30 +615,43 @@ function dibujar(nombre, n) {
     let l2 = pal.slice(i).join(' ');
     while (l2 && c.measureText(l2 + '…').width > 800) l2 = l2.slice(0, -1);
     if (i < pal.length && l2 !== pal.slice(i).join(' ')) l2 += '…';
-    c.fillText(l1, 540, cy0 + 152); c.fillText(l2, 540, cy0 + 222);
+    c.fillText(l1, 540, cy0 + O.n1); c.fillText(l2, 540, cy0 + O.n2);
   }
   c.strokeStyle = '#dde2ef'; c.lineWidth = 2; c.setLineDash([2, 10]); c.lineCap = 'round';
-  c.beginPath(); c.moveTo(190, cy0 + 252); c.lineTo(890, cy0 + 252); c.stroke(); c.setLineDash([]);
+  c.beginPath(); c.moveTo(190, cy0 + O.d); c.lineTo(890, cy0 + O.d); c.stroke(); c.setLineDash([]);
   // pase
   const num = String(n), pal2 = n === 1 ? 'PERSONA' : 'PERSONAS';
   c.font = '600 30px Jost'; const wA = c.measureText('PASE PARA').width + 8*8, wC = c.measureText(pal2).width + 8*(pal2.length-1);
   c.font = '700 60px Cinzel'; const wB = c.measureText(num).width;
-  const gap = 24, tot = wA + wB + wC + gap*2 + 70, px = 540 - tot/2, py = cy0 + 278;
+  const gap = 24, tot = wA + wB + wC + gap*2 + 70, px = 540 - tot/2, py = cy0 + O.p;
   c.fillStyle = '#13245e'; rrect(c, px, py, tot, 70, 35); c.fill();
   let xx = px + 35;
   c.fillStyle = '#fff'; c.font = '600 30px Jost'; spaced(c, 'PASE PARA', xx + wA/2, py + 46, 8); xx += wA + gap;
   c.fillStyle = '#ff8a94'; c.font = '700 60px Cinzel'; c.fillText(num, xx + wB/2, py + 57); xx += wB + gap;
   c.fillStyle = '#fff'; c.font = '600 30px Jost'; spaced(c, pal2, xx + wC/2, py + 46, 8);
+  // quién invita
+  if (de) {
+    const quien = de === 'todos' ? 'toda la Promoción LEX 2026' : de;
+    c.font = '600 24px Jost'; const lbl = 'TE INVITA', wl = c.measureText(lbl).width + 6*(lbl.length-1);
+    let z = 56; c.font = `600 ${z}px Caveat`; while (c.measureText(quien).width + wl + 22 > 780 && z > 34) { z -= 2; c.font = `600 ${z}px Caveat`; }
+    const wq = c.measureText(quien).width, x0 = 540 - (wl + 22 + wq)/2, by = cy0 + 398;  // línea de quien invita
+    c.fillStyle = '#8a93b5'; c.font = '600 24px Jost'; spaced(c, lbl, x0 + wl/2, by - 4, 6);
+    c.fillStyle = '#d0202f'; c.font = `600 ${z}px Caveat`; c.textAlign = 'left'; c.fillText(quien, x0 + wl + 22, by); c.textAlign = 'center';
+  }
   // datos del evento
-  c.fillStyle = '#fff'; c.font = '600 34px Jost'; spaced(c, 'VIERNES 18 DE DICIEMBRE · 7:00 P. M.', 540, 1690, 4);
-  c.font = '700 50px Cinzel'; c.fillText('La Cúpula Discotec', 540, 1758);
-  c.fillStyle = '#c8d4f5'; c.font = '500 29px Jost'; c.fillText('Jr. Gamaniel Blanco 400 · Cerro de Pasco', 540, 1806);
-  c.fillStyle = '#ffb3ba'; c.font = '600 60px Caveat'; c.fillText('¡Te esperamos!', 540, 1868);
+  c.fillStyle = '#fff'; c.font = '600 34px Jost'; spaced(c, 'VIERNES 18 DE DICIEMBRE · 7:00 P. M.', 540, 1700, 4);
+  c.font = '700 50px Cinzel'; c.fillText('La Cúpula Discotec', 540, 1764);
+  c.fillStyle = '#c8d4f5'; c.font = '500 29px Jost'; c.fillText('Jr. Gamaniel Blanco 400 · Cerro de Pasco', 540, 1808);
+  c.fillStyle = '#ffb3ba'; c.font = '600 54px Caveat'; c.fillText('¡Te esperamos!', 540, 1862);
   c.restore();
 }
 let iN = 1, pend = 0;
 const setI = v => { iN = Math.max(1, Math.min(10, v)); $('iOut').textContent = iN; repintar(); };
-const repintar = () => { cancelAnimationFrame(pend); pend = requestAnimationFrame(() => dibujar($('iNom').value, iN)); };
+const quienInvita = () => { const v = $('iDe').value; return v === 'otro' ? $('iDeOtro').value.trim() : v; };
+const repintar = () => { cancelAnimationFrame(pend); pend = requestAnimationFrame(() => dibujar($('iNom').value, iN, quienInvita())); };
+$('iDe').addEventListener('change', () => { const o = $('iDe').value === 'otro'; $('iDeOtro').hidden = !o; if (o) $('iDeOtro').focus(); repintar(); });
+$('iDeOtro').addEventListener('input', repintar);
+const ponerDe = d => { if (!d) return; if (d === 'Toda la promoción') { $('iDe').value = 'todos'; return; } const op = [...$('iDe').options].find(o => o.value.startsWith(d.split(' ')[0] + ' ') && o.value.includes(d.split(' ')[1] || '')); if (op) $('iDe').value = op.value; };
 $('iMenos').addEventListener('click', () => setI(iN - 1));
 $('iMas').addEventListener('click', () => setI(iN + 1));
 $('iNom').addEventListener('input', () => { $('iErr').textContent = ''; repintar(); });
@@ -634,8 +662,8 @@ const blobDe = () => new Promise(r => cv.toBlob(r, 'image/jpeg', .92));
 let urlPrev = null, archivo = null;
 const puedeCompartir = f => { try { return !!(navigator.canShare && navigator.canShare({ files: [f] })); } catch (e) { return false; } };
 if (puedeCompartir(new File([new Blob(['x'], { type: 'image/jpeg' })], 'x.jpg', { type: 'image/jpeg' }))) $('iSh').hidden = false;
-async function generar(nom, n) {
-  await listo; dibujar(nom, n);
+async function generar(nom, n, de) {
+  await listo; dibujar(nom, n, de);
   const b = await blobDe();
   if (urlPrev) URL.revokeObjectURL(urlPrev);
   urlPrev = URL.createObjectURL(b);
@@ -646,16 +674,16 @@ const compartir = async () => {
   if (!archivo) return;
   try { await navigator.share({ files: [archivo], text: WA_TXT }); } catch (e) {}
 };
-async function descargarYMostrar(nom, n) {
-  const u = await generar(nom, n);
+async function descargarYMostrar(nom, n, de) {
+  const u = await generar(nom, n, de);
   const a = document.createElement('a'); a.href = u; a.download = archivo.name; document.body.appendChild(a); a.click(); a.remove();
   $('lbImg').src = u; $('lbDl').href = u; $('lbDl').download = archivo.name;
   $('lbSh').hidden = !puedeCompartir(archivo);
   $('lb').hidden = false; document.body.style.overflow = 'hidden';
 }
 const pedirNombre = () => { const nom = $('iNom').value.trim(); if (nom.length < 2) { $('iErr').textContent = 'Escribe el nombre del invitado.'; $('iNom').focus(); return null; } return nom; };
-$('iDl').addEventListener('click', () => { const nom = pedirNombre(); if (nom) descargarYMostrar(nom, iN); });
-$('iSh').addEventListener('click', async () => { const nom = pedirNombre(); if (!nom) return; await generar(nom, iN); compartir(); });
+$('iDl').addEventListener('click', () => { const nom = pedirNombre(); if (nom) descargarYMostrar(nom, iN, quienInvita()); });
+$('iSh').addEventListener('click', async () => { const nom = pedirNombre(); if (!nom) return; await generar(nom, iN, quienInvita()); compartir(); });
 $('lbSh').addEventListener('click', compartir);
 const cerrarLb = () => { $('lb').hidden = true; if (!panel.classList.contains('open')) document.body.style.overflow = ''; };
 $('lbX').addEventListener('click', cerrarLb);
@@ -704,17 +732,17 @@ const cargar = () => fetch(API).then(r => r.json()).then(render).catch(() => { $
 cargar(); setInterval(() => { if (!document.hidden) cargar(); }, 45000);
 
 let yo = null;
-const mostrarOk = (nombre, n) => {
-  yo = { nombre, personas: n || 1 };
+const mostrarOk = (nombre, n, de) => {
+  yo = { nombre, personas: n || 1, de: de || '' };
   $('form').hidden = true; $('ok').hidden = false;
   $('okT').textContent = `¡Gracias, ${nombre.split(' ')[0]}!`;
   $('okP').textContent = 'Pase para ' + pl(yo.personas);
   $$('.js-ctaT').forEach(e => e.textContent = 'Ya confirmaste ✓');
   $$('.bar .r').forEach(e => e.classList.add('done'));
-  if (!$('iNom').value) { $('iNom').value = nombre; setI(yo.personas); }
+  if (!$('iNom').value) { $('iNom').value = nombre; ponerDe(yo.de); setI(yo.personas); }
 };
-try { const prev = JSON.parse(localStorage.getItem('lex26-rsvp') || 'null'); if (prev && prev.nombre) mostrarOk(prev.nombre, prev.personas); } catch (e) {}
-$('okDl').addEventListener('click', () => { if (yo) descargarYMostrar(yo.nombre, yo.personas); });
+try { const prev = JSON.parse(localStorage.getItem('lex26-rsvp') || 'null'); if (prev && prev.nombre) mostrarOk(prev.nombre, prev.personas, prev.de); } catch (e) {}
+$('okDl').addEventListener('click', () => { if (yo) descargarYMostrar(yo.nombre, yo.personas, yo.de === 'Toda la promoción' ? 'todos' : ($('iDe').value && $('iDe').value !== 'otro' ? $('iDe').value : yo.de)); });
 $('otra').addEventListener('click', () => {
   $('ok').hidden = true; $('form').hidden = false; $('form').reset(); setN(1); $('fNom').focus();
   $$('.js-ctaT').forEach(e => e.textContent = 'Confirmar asistencia'); $$('.bar .r').forEach(e => e.classList.remove('done'));
@@ -729,8 +757,8 @@ $('form').addEventListener('submit', async ev => {
     const r = await fetch(API, { method: 'POST', body: JSON.stringify({ nombre, personas, de: $('fDe').value, mensaje: $('fMsg').value.trim() }) });
     const d = await r.json();
     if (!d.ok) throw new Error(d.error || 'error');
-    render(d); $('iNom').value = ''; mostrarOk(nombre, personas);
-    try { localStorage.setItem('lex26-rsvp', JSON.stringify({ nombre, personas })); } catch (e) {}
+    const de = $('fDe').value; render(d); $('iNom').value = ''; mostrarOk(nombre, personas, de);
+    try { localStorage.setItem('lex26-rsvp', JSON.stringify({ nombre, personas, de })); } catch (e) {}
   } catch (e) {
     $('err').textContent = 'No se pudo enviar. Revisa tu conexión e inténtalo otra vez.';
   } finally { $('send').disabled = false; btn.textContent = 'Confirmar asistencia'; }
